@@ -1,7 +1,3 @@
-//
-// Created by mikab on 21.08.2026.
-//
-
 #include "BluetoothConnectionDetector.hpp"
 
 #include "../utilities/Helperfunctions.hpp"
@@ -58,7 +54,6 @@ std::vector<Connection> BluetoothConnectionDetector::findDeactivatedConnections(
  *
  * @param activeConnections the vector of ConnectionInfos objects
  * @param device the current device
- * @param adapterBtAddr the bluetooth address of an adapter
  * @return the index of the object in the vector
  */
 int BluetoothConnectionDetector::searchDetectedConnection(const std::vector<Connection>& activeConnections,const Device& device) {
@@ -75,13 +70,13 @@ int BluetoothConnectionDetector::searchDetectedConnection(const std::vector<Conn
 
 
 /**
- * Updates the ConnectionInfo object and moves it to the closedConnection vector
+ * Updates the Connection object and moves it to the closedConnection vector
  * @param activeConnections vector of active connections
  * @param closedConnections vector of closed connections
  * @param device current device object
  * @param index index of the vector to get the ConnectionInfo object to finish
  */
-void BluetoothConnectionDetector::finishActiveConnection(std::vector<Connection>& activeConnections,std::vector<Connection>& closedConnections,const Device& device,int index) {
+void BluetoothConnectionDetector::finishActiveConnection(std::vector<Connection>& activeConnections,std::vector<Connection>& closedConnections,const Device& device, const int index) {
     auto connection = activeConnections.at(index);
     connection.setEndTime(device.getLastUsed());
     connection.calculateDifference();
