@@ -17,6 +17,7 @@ public:
     void calculateDifference();
 
     void print();
+    std::string toString();
 
 private:
     DateTime start;

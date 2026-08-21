@@ -42,3 +42,15 @@ void Connection::print(){
   std::cout << "End: " << end.toString() << '\n';
   std::cout << "Time: " << difference.toString() << '\n';
 }
+
+std::string Connection::toString() {
+    std::stringstream stream;
+    stream << "Connection: " << '\n';
+    stream << "Adapter: " << convertBtAddrToStr(adapterAddr) << '\n';
+    stream << "Device: " << convertBtAddrToStr(deviceAddr) << '\n';
+    stream << "Start: " << start.toString() << '\n';
+    stream << "End: " << end.toString() << '\n';
+    stream << "Time: " << difference.toString() << '\n';
+
+    return stream.str();
+}

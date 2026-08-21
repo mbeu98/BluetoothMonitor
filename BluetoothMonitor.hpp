@@ -2,9 +2,10 @@
 #include "logic/BluetoothAdapterFinder.hpp"
 #include "logic/BluetoothDeviceScanner.hpp"
 #include "logic/BluetoothConnectionDetector.hpp"
+#include "utilities/FileWriter.hpp"
 class BluetoothMonitor {
   public:
-    BluetoothMonitor(BluetoothAdapterFinder* adapterFinder, BluetoothDeviceScanner* deviceScanner, BluetoothConnectionDetector* connectionDetector);
+    BluetoothMonitor(BluetoothAdapterFinder* adapterFinder, BluetoothDeviceScanner* deviceScanner, BluetoothConnectionDetector* connectionDetector, FileWriter* fileWriter);
     BluetoothMonitor() = delete;
     ~BluetoothMonitor() = default;
     BluetoothMonitor(const BluetoothMonitor&) = delete;
@@ -22,6 +23,8 @@ class BluetoothMonitor {
     std::vector<Device> allDevices;
     std::vector<Connection> activeConnections;
     std::vector<Connection> deactivatedConnections;
+
+    FileWriter* fileWriter;
 
     void getAdapters();
     void getDevices();

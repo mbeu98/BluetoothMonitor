@@ -49,6 +49,22 @@ cmake_ninja_workdir = C$:\Users\mikab\CLionProjects\BluetoothMonitor\cmake-build
 
 build cmake_object_order_depends_target_BluetoothMonitor: phony || .
 
+build CMakeFiles\BluetoothMonitor.dir\utilities\FileWriter.cpp.obj.ddi: CXX_SCAN__BluetoothMonitor_Debug C$:\Users\mikab\CLionProjects\BluetoothMonitor\utilities\FileWriter.cpp || cmake_object_order_depends_target_BluetoothMonitor
+  DEP_FILE = CMakeFiles\BluetoothMonitor.dir\utilities\FileWriter.cpp.obj.ddi.d
+  DYNDEP_INTERMEDIATE_FILE = CMakeFiles\BluetoothMonitor.dir\utilities\FileWriter.cpp.obj.ddi
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++latest -MDd -Zi
+  OBJ_FILE = CMakeFiles\BluetoothMonitor.dir\utilities\FileWriter.cpp.obj
+  PREPROCESSED_OUTPUT_FILE = CMakeFiles\BluetoothMonitor.dir\utilities\FileWriter.cpp.obj.ddi.i
+
+build CMakeFiles\BluetoothMonitor.dir\utilities\FileWriter.cpp.obj: CXX_COMPILER__BluetoothMonitor_scanned_Debug C$:\Users\mikab\CLionProjects\BluetoothMonitor\utilities\FileWriter.cpp | CMakeFiles\BluetoothMonitor.dir\utilities\FileWriter.cpp.obj.modmap || cmake_object_order_depends_target_BluetoothMonitor CMakeFiles\BluetoothMonitor.dir\CXX.dd
+  DYNDEP_MODULE_MAP_FILE = CMakeFiles\BluetoothMonitor.dir\utilities\FileWriter.cpp.obj.modmap
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++latest -MDd -Zi
+  OBJECT_DIR = CMakeFiles\BluetoothMonitor.dir
+  OBJECT_FILE_DIR = CMakeFiles\BluetoothMonitor.dir\utilities
+  TARGET_COMPILE_PDB = CMakeFiles\BluetoothMonitor.dir\
+  TARGET_PDB = BluetoothMonitor.pdb
+  dyndep = CMakeFiles/BluetoothMonitor.dir/CXX.dd
+
 build CMakeFiles\BluetoothMonitor.dir\utilities\DateTime.cpp.obj.ddi: CXX_SCAN__BluetoothMonitor_Debug C$:\Users\mikab\CLionProjects\BluetoothMonitor\utilities\DateTime.cpp || cmake_object_order_depends_target_BluetoothMonitor
   DEP_FILE = CMakeFiles\BluetoothMonitor.dir\utilities\DateTime.cpp.obj.ddi.d
   DYNDEP_INTERMEDIATE_FILE = CMakeFiles\BluetoothMonitor.dir\utilities\DateTime.cpp.obj.ddi
@@ -177,6 +193,22 @@ build CMakeFiles\BluetoothMonitor.dir\logic\BluetoothDeviceScanner.cpp.obj: CXX_
   TARGET_PDB = BluetoothMonitor.pdb
   dyndep = CMakeFiles/BluetoothMonitor.dir/CXX.dd
 
+build CMakeFiles\BluetoothMonitor.dir\BluetoothMonitor.cpp.obj.ddi: CXX_SCAN__BluetoothMonitor_Debug C$:\Users\mikab\CLionProjects\BluetoothMonitor\BluetoothMonitor.cpp || cmake_object_order_depends_target_BluetoothMonitor
+  DEP_FILE = CMakeFiles\BluetoothMonitor.dir\BluetoothMonitor.cpp.obj.ddi.d
+  DYNDEP_INTERMEDIATE_FILE = CMakeFiles\BluetoothMonitor.dir\BluetoothMonitor.cpp.obj.ddi
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++latest -MDd -Zi
+  OBJ_FILE = CMakeFiles\BluetoothMonitor.dir\BluetoothMonitor.cpp.obj
+  PREPROCESSED_OUTPUT_FILE = CMakeFiles\BluetoothMonitor.dir\BluetoothMonitor.cpp.obj.ddi.i
+
+build CMakeFiles\BluetoothMonitor.dir\BluetoothMonitor.cpp.obj: CXX_COMPILER__BluetoothMonitor_scanned_Debug C$:\Users\mikab\CLionProjects\BluetoothMonitor\BluetoothMonitor.cpp | CMakeFiles\BluetoothMonitor.dir\BluetoothMonitor.cpp.obj.modmap || cmake_object_order_depends_target_BluetoothMonitor CMakeFiles\BluetoothMonitor.dir\CXX.dd
+  DYNDEP_MODULE_MAP_FILE = CMakeFiles\BluetoothMonitor.dir\BluetoothMonitor.cpp.obj.modmap
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++latest -MDd -Zi
+  OBJECT_DIR = CMakeFiles\BluetoothMonitor.dir
+  OBJECT_FILE_DIR = CMakeFiles\BluetoothMonitor.dir
+  TARGET_COMPILE_PDB = CMakeFiles\BluetoothMonitor.dir\
+  TARGET_PDB = BluetoothMonitor.pdb
+  dyndep = CMakeFiles/BluetoothMonitor.dir/CXX.dd
+
 build CMakeFiles\BluetoothMonitor.dir\main.cpp.obj.ddi: CXX_SCAN__BluetoothMonitor_Debug C$:\Users\mikab\CLionProjects\BluetoothMonitor\main.cpp || cmake_object_order_depends_target_BluetoothMonitor
   DEP_FILE = CMakeFiles\BluetoothMonitor.dir\main.cpp.obj.ddi.d
   DYNDEP_INTERMEDIATE_FILE = CMakeFiles\BluetoothMonitor.dir\main.cpp.obj.ddi
@@ -193,7 +225,7 @@ build CMakeFiles\BluetoothMonitor.dir\main.cpp.obj: CXX_COMPILER__BluetoothMonit
   TARGET_PDB = BluetoothMonitor.pdb
   dyndep = CMakeFiles/BluetoothMonitor.dir/CXX.dd
 
-build CMakeFiles\BluetoothMonitor.dir\CXX.dd | C$:\Users\mikab\CLionProjects\BluetoothMonitor\cmake-build-debug\CMakeFiles\BluetoothMonitor.dir\CXXModules.json CMakeFiles\BluetoothMonitor.dir\utilities\DateTime.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\utilities\Helperfunctions.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\data_objects\Adapter.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\data_objects\Device.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\data_objects\Connection.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\logic\BluetoothConnectionDetector.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\logic\BluetoothAdapterFinder.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\logic\BluetoothDeviceScanner.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\main.cpp.obj.modmap: CXX_DYNDEP__BluetoothMonitor_Debug CMakeFiles\BluetoothMonitor.dir\utilities\DateTime.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\utilities\Helperfunctions.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\data_objects\Adapter.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\data_objects\Device.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\data_objects\Connection.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\logic\BluetoothConnectionDetector.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\logic\BluetoothAdapterFinder.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\logic\BluetoothDeviceScanner.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\main.cpp.obj.ddi | C$:\Users\mikab\CLionProjects\BluetoothMonitor\cmake-build-debug\CMakeFiles\BluetoothMonitor.dir\CXXDependInfo.json
+build CMakeFiles\BluetoothMonitor.dir\CXX.dd | C$:\Users\mikab\CLionProjects\BluetoothMonitor\cmake-build-debug\CMakeFiles\BluetoothMonitor.dir\CXXModules.json CMakeFiles\BluetoothMonitor.dir\utilities\FileWriter.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\utilities\DateTime.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\utilities\Helperfunctions.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\data_objects\Adapter.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\data_objects\Device.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\data_objects\Connection.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\logic\BluetoothConnectionDetector.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\logic\BluetoothAdapterFinder.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\logic\BluetoothDeviceScanner.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\BluetoothMonitor.cpp.obj.modmap CMakeFiles\BluetoothMonitor.dir\main.cpp.obj.modmap: CXX_DYNDEP__BluetoothMonitor_Debug CMakeFiles\BluetoothMonitor.dir\utilities\FileWriter.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\utilities\DateTime.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\utilities\Helperfunctions.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\data_objects\Adapter.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\data_objects\Device.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\data_objects\Connection.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\logic\BluetoothConnectionDetector.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\logic\BluetoothAdapterFinder.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\logic\BluetoothDeviceScanner.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\BluetoothMonitor.cpp.obj.ddi CMakeFiles\BluetoothMonitor.dir\main.cpp.obj.ddi | C$:\Users\mikab\CLionProjects\BluetoothMonitor\cmake-build-debug\CMakeFiles\BluetoothMonitor.dir\CXXDependInfo.json
 
 
 # =============================================================================
@@ -203,7 +235,7 @@ build CMakeFiles\BluetoothMonitor.dir\CXX.dd | C$:\Users\mikab\CLionProjects\Blu
 #############################################
 # Link the executable BluetoothMonitor.exe
 
-build BluetoothMonitor.exe: CXX_EXECUTABLE_LINKER__BluetoothMonitor_Debug CMakeFiles\BluetoothMonitor.dir\utilities\DateTime.cpp.obj CMakeFiles\BluetoothMonitor.dir\utilities\Helperfunctions.cpp.obj CMakeFiles\BluetoothMonitor.dir\data_objects\Adapter.cpp.obj CMakeFiles\BluetoothMonitor.dir\data_objects\Device.cpp.obj CMakeFiles\BluetoothMonitor.dir\data_objects\Connection.cpp.obj CMakeFiles\BluetoothMonitor.dir\logic\BluetoothConnectionDetector.cpp.obj CMakeFiles\BluetoothMonitor.dir\logic\BluetoothAdapterFinder.cpp.obj CMakeFiles\BluetoothMonitor.dir\logic\BluetoothDeviceScanner.cpp.obj CMakeFiles\BluetoothMonitor.dir\main.cpp.obj
+build BluetoothMonitor.exe: CXX_EXECUTABLE_LINKER__BluetoothMonitor_Debug CMakeFiles\BluetoothMonitor.dir\utilities\FileWriter.cpp.obj CMakeFiles\BluetoothMonitor.dir\utilities\DateTime.cpp.obj CMakeFiles\BluetoothMonitor.dir\utilities\Helperfunctions.cpp.obj CMakeFiles\BluetoothMonitor.dir\data_objects\Adapter.cpp.obj CMakeFiles\BluetoothMonitor.dir\data_objects\Device.cpp.obj CMakeFiles\BluetoothMonitor.dir\data_objects\Connection.cpp.obj CMakeFiles\BluetoothMonitor.dir\logic\BluetoothConnectionDetector.cpp.obj CMakeFiles\BluetoothMonitor.dir\logic\BluetoothAdapterFinder.cpp.obj CMakeFiles\BluetoothMonitor.dir\logic\BluetoothDeviceScanner.cpp.obj CMakeFiles\BluetoothMonitor.dir\BluetoothMonitor.cpp.obj CMakeFiles\BluetoothMonitor.dir\main.cpp.obj
   FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -MDd -Zi
   LINK_FLAGS = /machine:x64 /debug /INCREMENTAL /subsystem:console
   LINK_LIBRARIES = Bthprops.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib

@@ -1,4 +1,6 @@
 ninja_dyndep_version = 1.0
+build CMakeFiles\BluetoothMonitor.dir\utilities\FileWriter.cpp.obj: dyndep
+
 build CMakeFiles\BluetoothMonitor.dir\utilities\DateTime.cpp.obj: dyndep
 
 build CMakeFiles\BluetoothMonitor.dir\utilities\Helperfunctions.cpp.obj: dyndep
@@ -14,6 +16,8 @@ build CMakeFiles\BluetoothMonitor.dir\logic\BluetoothConnectionDetector.cpp.obj:
 build CMakeFiles\BluetoothMonitor.dir\logic\BluetoothAdapterFinder.cpp.obj: dyndep
 
 build CMakeFiles\BluetoothMonitor.dir\logic\BluetoothDeviceScanner.cpp.obj: dyndep
+
+build CMakeFiles\BluetoothMonitor.dir\BluetoothMonitor.cpp.obj: dyndep
 
 build CMakeFiles\BluetoothMonitor.dir\main.cpp.obj: dyndep
 

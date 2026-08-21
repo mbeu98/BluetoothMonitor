@@ -2,15 +2,20 @@
 #include "logic/BluetoothAdapterFinder.hpp"
 #include "logic/BluetoothDeviceScanner.hpp"
 #include "logic/BluetoothConnectionDetector.hpp"
+#include "utilities/FileWriter.hpp"
+#include "BluetoothMonitor.hpp"
 #include <thread>
 #include <chrono>
 int main() {
     BluetoothAdapterFinder finder;
     BluetoothDeviceScanner deviceScanner;
     BluetoothConnectionDetector connectionDetector;
+    FileWriter fileWriter("ActiveBluetoothConnections");
 
-    auto closedConnections = connectionDetector.findDeactivatedConnections(activeConnections, allDevices);
-    deactivatedConnections.insert(deactivatedConnections.end(), closedConnections.begin(), closedConnections.end());
+    BluetoothMonitor monitor(&finder, &deviceScanner, &connectionDetector, &fileWriter);
+    monitor.start();
+
+
 
     return 0;
 }

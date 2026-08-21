@@ -1,7 +1,7 @@
 #include "BluetoothMonitor.hpp"
 
 
-BluetoothMonitor::BluetoothMonitor(BluetoothAdapterFinder* adapterFinder, BluetoothDeviceScanner* deviceScanner, BluetoothConnectionDetector* connectionDetector){
+BluetoothMonitor::BluetoothMonitor(BluetoothAdapterFinder* adapterFinder, BluetoothDeviceScanner* deviceScanner, BluetoothConnectionDetector* connectionDetector, FileWriter* fileWriter) {
   this->adapterFinder = adapterFinder;
   this->deviceScanner = deviceScanner;
   this->connectionDetector = connectionDetector;
@@ -11,6 +11,8 @@ BluetoothMonitor::BluetoothMonitor(BluetoothAdapterFinder* adapterFinder, Blueto
   activeConnections.reserve(5);
   deactivatedConnections.reserve(5);
 
+  this->fileWriter = fileWriter;
+
 }
 
 
@@ -19,8 +21,11 @@ void BluetoothMonitor::start(){
   getAdapters();
   getDevices();
   getActiveConnections();
+  std::for_each(activeConnections.begin(), activeConnections.end(), [](Connection& connection){connection.print();});
+  std::for_each(activeConnections.begin(), activeConnections.end(), [&](Connection& connection){fileWriter->write(connection.toString());});
   //Hier muss noch was passieren
-  getDeactivatedConnections();
+  //getDeactivatedConnections();
+
 
 
 }
