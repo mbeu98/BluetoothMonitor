@@ -1,7 +1,7 @@
 #pragma once
-#include <iostream>
 #include "../data_objects/Adapter.hpp"
-
+#include <vector>
+#include <windows.h>
 
 /**
 * Detects bluetooth adapters using windows api

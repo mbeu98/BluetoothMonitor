@@ -1,6 +1,10 @@
 #include <iostream>
-
+#include "logic/BluetoothAdapterFinder.hpp"
 int main() {
-    std::cout << "Hello, World!" << std::endl;
+    BluetoothAdapterFinder finder;
+    const auto adapters = finder.findActiveAdapters();
+    for (auto adapter : adapters) {
+        adapter.print();
+    }
     return 0;
 }

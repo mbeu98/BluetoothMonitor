@@ -1,0 +1,22 @@
+# ninja log v6
+12	333	8090061069100507	CMakeFiles/BluetoothMonitor.dir/logic/BluetoothAdapterFinder.cpp.obj.ddi	bbc458e9824590c7
+2	312	8090059543506756	CMakeFiles/BluetoothMonitor.dir/data_objects/Adapter.cpp.obj.ddi	6316f677e4d11b3e
+19	336	8090061069164855	CMakeFiles/BluetoothMonitor.dir/main.cpp.obj.ddi	6503ff04e42594a0
+336	367	8090061072340516	CMakeFiles/BluetoothMonitor.dir/CXX.dd	aec05823b2c8c39b
+336	367	8090061072340516	C:/Users/mikab/CLionProjects/BluetoothMonitor/cmake-build-debug/CMakeFiles/BluetoothMonitor.dir/CXXModules.json	aec05823b2c8c39b
+336	367	8090061072340516	CMakeFiles/BluetoothMonitor.dir/data_objects/Adapter.cpp.obj.modmap	aec05823b2c8c39b
+336	367	8090061072340516	CMakeFiles/BluetoothMonitor.dir/logic/BluetoothAdapterFinder.cpp.obj.modmap	aec05823b2c8c39b
+336	367	8090061072340516	CMakeFiles/BluetoothMonitor.dir/main.cpp.obj.modmap	aec05823b2c8c39b
+388	1857	8090059547373778	CMakeFiles/BluetoothMonitor.dir/data_objects/Adapter.cpp.obj	66d7fc9dee01071f
+374	1696	8090061072723892	CMakeFiles/BluetoothMonitor.dir/main.cpp.obj	9c8403ddb507a81c
+369	1712	8090061072667085	CMakeFiles/BluetoothMonitor.dir/logic/BluetoothAdapterFinder.cpp.obj	4c97828aff7bde7f
+11	273	8090062884041973	CMakeFiles/BluetoothMonitor.dir/logic/BluetoothAdapterFinder.cpp.obj.ddi	bbc458e9824590c7
+16	301	8090062884093071	CMakeFiles/BluetoothMonitor.dir/main.cpp.obj.ddi	6503ff04e42594a0
+302	331	8090062886942533	CMakeFiles/BluetoothMonitor.dir/CXX.dd	aec05823b2c8c39b
+302	331	8090062886942533	C:/Users/mikab/CLionProjects/BluetoothMonitor/cmake-build-debug/CMakeFiles/BluetoothMonitor.dir/CXXModules.json	aec05823b2c8c39b
+302	331	8090062886942533	CMakeFiles/BluetoothMonitor.dir/data_objects/Adapter.cpp.obj.modmap	aec05823b2c8c39b
+302	331	8090062886942533	CMakeFiles/BluetoothMonitor.dir/logic/BluetoothAdapterFinder.cpp.obj.modmap	aec05823b2c8c39b
+302	331	8090062886942533	CMakeFiles/BluetoothMonitor.dir/main.cpp.obj.modmap	aec05823b2c8c39b
+332	1048	8090062887258831	CMakeFiles/BluetoothMonitor.dir/logic/BluetoothAdapterFinder.cpp.obj	4c97828aff7bde7f
+337	1508	8090062887299681	CMakeFiles/BluetoothMonitor.dir/main.cpp.obj	9c8403ddb507a81c
+1508	1816	8090062899013311	BluetoothMonitor.exe	873591b9d49f5fcf

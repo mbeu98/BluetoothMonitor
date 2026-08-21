@@ -1,5 +1,6 @@
 #include "BluetoothAdapterFinder.hpp"
-
+#include <bluetoothapis.h>
+#include <windows.h>
 /**
  * Finds the enabled bluetooth adapters of the computer
  * @return a vector with the AdapterInfo of every adapter found

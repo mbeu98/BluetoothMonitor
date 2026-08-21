@@ -1,9 +1,9 @@
 #pragma once
-#include "Device.hpp"
-#include <vector>
+//#include "Device.hpp"
 #include <windows.h>
 #include <bluetoothapis.h>
 #include <string>
+
 /**
 * Holds information about a bluetooth adapter (radio)
 */
@@ -19,13 +19,14 @@ public:
     [[nodiscard]] HANDLE getHandle() const;
 
     [[nodiscard]] std::string toString() const;
+    void print() const ;
 
 private:
     const BTH_ADDR btAddr;
     const WCHAR* name;
     const ULONG adapterClass;
     const USHORT manufacturer;
-    const HANDLE adapterHandle;
+    HANDLE adapterHandle;
 };
 
 
