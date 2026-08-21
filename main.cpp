@@ -5,8 +5,9 @@ int main() {
     BluetoothAdapterFinder finder;
     BluetoothDeviceScanner deviceScanner;
 
-    const auto adapters = finder.findActiveAdapters();
+    std::vector<Adapter> adapters = finder.findActiveAdapters();
     std::vector<Device> allDevices;
+
     for (auto adapter : adapters) {
         auto devices = deviceScanner.scan(adapter.getHandle(),adapter.getAddr());
         allDevices.insert(allDevices.end(), devices.begin(), devices.end());
