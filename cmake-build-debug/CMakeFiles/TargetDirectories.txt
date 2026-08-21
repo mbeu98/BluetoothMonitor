@@ -1,0 +1,3 @@
+C:/Users/mikab/CLionProjects/BluetoothMonitor/cmake-build-debug/CMakeFiles/BluetoothMonitor.dir
+C:/Users/mikab/CLionProjects/BluetoothMonitor/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/mikab/CLionProjects/BluetoothMonitor/cmake-build-debug/CMakeFiles/rebuild_cache.dir
