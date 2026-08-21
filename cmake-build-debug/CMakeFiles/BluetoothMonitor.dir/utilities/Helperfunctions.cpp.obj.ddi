@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CMakeFiles\\BluetoothMonitor.dir\\utilities\\Helperfunctions.cpp.obj",
+            "outputs": [
+                "C:\\Users\\mikab\\CLionProjects\\BluetoothMonitor\\cmake-build-debug\\vc140.pdb",
+                "CMakeFiles\\BluetoothMonitor.dir\\utilities\\Helperfunctions.cpp.obj.ddi"
+            ],
+            "requires": []
+        }
+    ]
+}

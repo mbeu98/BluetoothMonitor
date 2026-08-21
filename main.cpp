@@ -1,10 +1,16 @@
-#include <iostream>
+#include <algorithm>
 #include "logic/BluetoothAdapterFinder.hpp"
+#include "logic/BluetoothDeviceScanner.hpp"
 int main() {
     BluetoothAdapterFinder finder;
+    BluetoothDeviceScanner deviceScanner;
+
     const auto adapters = finder.findActiveAdapters();
+    std::vector<Device> allDevices;
     for (auto adapter : adapters) {
-        adapter.print();
+        auto devices = deviceScanner.scan(adapter.getHandle(),adapter.getAddr());
+        allDevices.insert(allDevices.end(), devices.begin(), devices.end());
     }
+    std::ranges::for_each(allDevices, [](Device& device) {device.print();});
     return 0;
 }
