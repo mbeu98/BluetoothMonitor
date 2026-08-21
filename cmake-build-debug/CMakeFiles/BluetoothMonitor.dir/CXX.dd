@@ -7,6 +7,10 @@ build CMakeFiles\BluetoothMonitor.dir\data_objects\Adapter.cpp.obj: dyndep
 
 build CMakeFiles\BluetoothMonitor.dir\data_objects\Device.cpp.obj: dyndep
 
+build CMakeFiles\BluetoothMonitor.dir\data_objects\Connection.cpp.obj: dyndep
+
+build CMakeFiles\BluetoothMonitor.dir\logic\BluetoothConnectionDetector.cpp.obj: dyndep
+
 build CMakeFiles\BluetoothMonitor.dir\logic\BluetoothAdapterFinder.cpp.obj: dyndep
 
 build CMakeFiles\BluetoothMonitor.dir\logic\BluetoothDeviceScanner.cpp.obj: dyndep

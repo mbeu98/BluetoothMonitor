@@ -1,6 +1,7 @@
 #pragma once
 #include <iostream>
 #include "../data_objects/Device.hpp"
+#include "../data_objects/Adapter.hpp"
 
 class BluetoothDeviceScanner {
 public:

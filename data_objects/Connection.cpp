@@ -2,13 +2,14 @@
 #include <sstream>
 #include <iomanip>
 #include <iostream>
+#include "../utilities/Helperfunctions.hpp"
 
 
-Connection::Connection(BTH_ADDR adapterId, BTH_ADDR deviceId, DateTime start, DateTime end){
+Connection::Connection(BTH_ADDR adapterAddr, BTH_ADDR deviceAddr, DateTime start, DateTime end){
     this->start = start;
     this->end = end;
-    this->adapterId = adapterId;
-    this->deviceId = deviceId;
+    this->adapterAddr = adapterAddr;
+    this->deviceAddr = deviceAddr;
     this->difference = DateTime(0,0,0,0,0,0,0);
 }
 
@@ -18,11 +19,11 @@ DateTime Connection::getStart() const{
 DateTime Connection::getEnd() const{
     return this->end;
 }
-BTH_ADDR Connection::getAdapterId() const{
-    return this->adapterId;
+BTH_ADDR Connection::getAdapterAddr() const{
+    return this->adapterAddr;
 }
-BTH_ADDR Connection::getDeviceId() const{
-    return this->deviceId;
+BTH_ADDR Connection::getDeviceAddr() const{
+    return this->deviceAddr;
 }
 
 void Connection::setEndTime(DateTime timestamp){
@@ -31,4 +32,13 @@ void Connection::setEndTime(DateTime timestamp){
 
 void Connection::calculateDifference(){
     this->difference = DateTime::difference(this->start, this->end);
+}
+
+void Connection::print(){
+  std::cout << "Connection: " << '\n';
+  std::cout << "Adapter: " << convertBtAddrToStr(adapterAddr) << '\n';
+  std::cout << "Device: " << convertBtAddrToStr(deviceAddr) << '\n';
+  std::cout << "Start: " << start.toString() << '\n';
+  std::cout << "End: " << end.toString() << '\n';
+  std::cout << "Time: " << difference.toString() << '\n';
 }
