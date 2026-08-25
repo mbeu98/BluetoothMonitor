@@ -1,13 +1,28 @@
 #include "BluetoothMonitor.hpp"
 
+#include <thread>
 
+
+BluetoothMonitor::BluetoothMonitor(BluetoothAdapterFinder* adapterFinder, BluetoothDeviceScanner* deviceScanner, BluetoothConnectionDetector* connectionDetector) {
+  this->adapterFinder = adapterFinder;
+  this->deviceScanner = deviceScanner;
+  this->connectionDetector = connectionDetector;
+
+  adapters.reserve(5);
+  devices.reserve(20);
+  activeConnections.reserve(5);
+  deactivatedConnections.reserve(5);
+
+  fileWriter = nullptr;
+
+}
 BluetoothMonitor::BluetoothMonitor(BluetoothAdapterFinder* adapterFinder, BluetoothDeviceScanner* deviceScanner, BluetoothConnectionDetector* connectionDetector, FileWriter* fileWriter) {
   this->adapterFinder = adapterFinder;
   this->deviceScanner = deviceScanner;
   this->connectionDetector = connectionDetector;
 
   adapters.reserve(5);
-  allDevices.reserve(20);
+  devices.reserve(20);
   activeConnections.reserve(5);
   deactivatedConnections.reserve(5);
 
@@ -16,34 +31,69 @@ BluetoothMonitor::BluetoothMonitor(BluetoothAdapterFinder* adapterFinder, Blueto
 }
 
 
-
 void BluetoothMonitor::start(){
-  getAdapters();
-  getDevices();
-  getActiveConnections();
-  std::for_each(activeConnections.begin(), activeConnections.end(), [](Connection& connection){connection.print();});
-  std::for_each(activeConnections.begin(), activeConnections.end(), [&](Connection& connection){fileWriter->write(connection.toString());});
-  //Hier muss noch was passieren
-  //getDeactivatedConnections();
-
-
+  updateAdapters();
+  updateDevices();
+  updateConnections();
+  writeOut();
 
 }
 
-void BluetoothMonitor::getAdapters(){
+
+/**
+ * Updates the vector with the adapters
+ */
+void BluetoothMonitor::updateAdapters(){
   adapters = adapterFinder->findActiveAdapters();
 }
-void BluetoothMonitor::getDevices(){
-  allDevices.clear();
+
+/**
+ * updates the vector with all devices over all adapters
+ */
+void BluetoothMonitor::updateDevices(){
+  devices.clear();
   for (auto adapter : adapters) {
-    auto devices = deviceScanner->scan(adapter.getHandle(),adapter.getAddr());
-    allDevices.insert(allDevices.end(), devices.begin(), devices.end());
+    auto current_devices = deviceScanner->scan(adapter.getHandle(),adapter.getAddr());
+    devices.insert(devices.end(), current_devices.begin(), current_devices.end());
   }
 }
 
-void BluetoothMonitor::getActiveConnections(){
-  activeConnections = connectionDetector->findActiveConnections(allDevices);
+/**
+ * updates the vector with the currently active bluetooth connections
+ */
+void BluetoothMonitor::updateActiveConnections(){
+  auto allActiveConnections = connectionDetector->findActiveConnections(devices);
+  std::ranges::copy_if(allActiveConnections, std::back_inserter(activeConnections), [&](const Connection& connection){return !connection.isMember(activeConnections);});
 }
-void BluetoothMonitor::getDeactivatedConnections(){
-  deactivatedConnections = connectionDetector->findDeactivatedConnections(activeConnections, allDevices);
+
+/**
+ * updates the vector with the bluetooth connections - those that were recognized as active connections before
+ */
+void BluetoothMonitor::updateDeactivatedConnections(){
+  auto allDeactivatedConnections = connectionDetector->findDeactivatedConnections(activeConnections, devices);
+  std::ranges::copy_if(allDeactivatedConnections, std::back_inserter(deactivatedConnections), [&](const Connection& connection){return !connection.isMember(activeConnections);});
+}
+
+
+
+std::vector<Adapter> BluetoothMonitor::getAdapters() const {return adapters;}
+std::vector<Device> BluetoothMonitor::getDevices() const{return devices;}
+std::vector<Connection> BluetoothMonitor::getActiveConnections() const{return activeConnections;}
+std::vector<Connection> BluetoothMonitor::getFinishedConnections() const{return deactivatedConnections;}
+
+
+/**
+ * writes the bluetooth connections as a string into a file using the file writer
+ */
+void BluetoothMonitor::writeOut() {
+  if (this->fileWriter != nullptr && !deactivatedConnections.empty()) {
+    auto latestConnection = deactivatedConnections.back();
+    fileWriter->write(latestConnection.toString());
+  }
+}
+
+
+void BluetoothMonitor::updateConnections() {
+  updateActiveConnections();
+  updateDeactivatedConnections();
 }

@@ -13,9 +13,11 @@ int main() {
     FileWriter fileWriter("ActiveBluetoothConnections");
 
     BluetoothMonitor monitor(&finder, &deviceScanner, &connectionDetector, &fileWriter);
-    monitor.start();
 
-
+    while (true) {
+        monitor.start();
+        std::this_thread::sleep_for(std::chrono::seconds(5));
+    }
 
     return 0;
 }

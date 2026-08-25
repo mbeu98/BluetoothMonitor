@@ -1,7 +1,0 @@
-Connection: 
-Adapter: 48:E7:DA:AC:F3:E4
-Device: B8:D5:0B:BF:57:74
-Start: 21/8/2026 - 18:58:25:305
-End: 21/8/2026 - 18:58:25:305
-Time: undefined
-

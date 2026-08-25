@@ -54,3 +54,12 @@ std::string Connection::toString() {
 
     return stream.str();
 }
+
+bool Connection::isMember(const std::span<Connection>& list) const {
+    for (const Connection& connection : list) {
+        if (connection.getAdapterAddr() == adapterAddr && connection.getDeviceAddr() == deviceAddr) {
+            return true;
+        }
+    }
+    return false;
+}

@@ -7,9 +7,9 @@ class BluetoothDeviceScanner {
 public:
     BluetoothDeviceScanner();
     ~BluetoothDeviceScanner() = default;
-    void setDeviceSearchParams(const bool authenticated, const bool remembered, const bool unknown, const bool  connected, const bool issueInquiry, const int timeoutMultiplier);
-    void setTimeoutMultiplier(const int multiplier);
-    std::vector<Device> scan(const HANDLE hRadio, const BTH_ADDR adapterAddress);
+    void setDeviceSearchParams(bool authenticated, bool remembered, bool unknown, bool  connected, bool issueInquiry, int timeoutMultiplier);
+    void setTimeoutMultiplier(int multiplier);
+    std::vector<Device> scan(HANDLE hRadio, BTH_ADDR adapterAddress);
 private:
     bool deviceSearchParam_fReturnAuthenticated;
     bool deviceSearchParam_fReturnRemembered;
@@ -19,7 +19,7 @@ private:
     int deviceSearchParam_cTimeoutMultiplier;
 
 
-    Device createDeviceInfo(const BLUETOOTH_DEVICE_INFO& deviceInfoStruct, const BTH_ADDR adapterAddress);
+    Device createDeviceInfo(const BLUETOOTH_DEVICE_INFO& deviceInfoStruct, BTH_ADDR adapterAddress);
 
 
 };

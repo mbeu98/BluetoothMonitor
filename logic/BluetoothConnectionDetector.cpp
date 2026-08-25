@@ -38,11 +38,8 @@ std::vector<Connection> BluetoothConnectionDetector::findDeactivatedConnections(
   std::vector<Connection> deactivatedConnections;
   for (const auto& device : devices) {
     if (device.getConnectedStatus() == false) {
-      std::wcout << device.getName() << " is NOT CONNECTED" << '\n';
       int indexOfActiveConnection = searchDetectedConnection(activeConnections,device);
-      std::cout << "index size_t: " << indexOfActiveConnection << '\n';
       if (indexOfActiveConnection > -1) {
-          std::cout << "Connection found" << '\n';
           finishActiveConnection(activeConnections,deactivatedConnections,device,indexOfActiveConnection);
       }
     }
@@ -57,11 +54,8 @@ std::vector<Connection> BluetoothConnectionDetector::findDeactivatedConnections(
  * @return the index of the object in the vector
  */
 int BluetoothConnectionDetector::searchDetectedConnection(const std::vector<Connection>& activeConnections,const Device& device) {
-    std::cout << " Index wird gesucht fur device: " << convertBtAddrToStr(device.getDeviceAddr()) << '\n';
     for (int index = 0; index < activeConnections.size(); index++) {
         if (activeConnections[index].getAdapterAddr() == device.getAdapterAddr() && activeConnections[index].getDeviceAddr() == device.getDeviceAddr()) {
-            std::cout << " Index gefunden fur device " << convertBtAddrToStr(device.getDeviceAddr()) << '\n';
-            std::cout << " Index " << index << '\n';
             return index;
         }
     }

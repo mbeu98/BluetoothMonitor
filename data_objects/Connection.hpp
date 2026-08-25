@@ -1,7 +1,10 @@
 #pragma once
 #include <windows.h>
 #include <bluetoothapis.h>
+#include <span>
+
 #include "../utilities/DateTime.hpp"
+#include "../utilities/Helperfunctions.hpp"
 
 class Connection {
 public:
@@ -18,6 +21,9 @@ public:
 
     void print();
     std::string toString();
+    bool isMember(const std::span<Connection>& list) const;
+
+
 
 private:
     DateTime start;
